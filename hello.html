@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon espace Data & IA</title>
+
+    <style>
+        /* STYLE GENERAL */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body
+            font-family: Arial, sans-serif;
+            background: #f3f5fa;
+            color: #202b42;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #14213d;
+            color: white;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #55c2ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #55c2ff;
+        }
+
+        /* SECTION HERO */
+        .hero {
+            padding: 90px 8%;
+            background: linear-gradient(120deg, #14213d, #245b91);
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #55c2ff;
+            color: #14213d;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 60px 8%;
+        }
+
+        section h2 {
+            color: #14213d;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        /* CARTES */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            color: #245b91;
+            margin-bottom: 12px;
+        }
+
+        /* COMPETENCES */
+        .skills {
+            background: white;
+        }
+
+        .skill {
+            margin-bottom: 18px;
+        }
+
+        .skill-bar {
+            background: #e0e6ef;
+            height: 12px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .skill-progress {
+            background: #245b91;
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        /* PROJETS */
+        .project {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #14213d;
+            color: white;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #55c2ff;
+        }
+
+        .contact a {
+            color: #55c2ff;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0d172b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* TELEPHONE */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- EN-TETE -->
+    <header>
+        <h2>Data & IA</h2>
+        <img src="portrait.PNG/2A97B77A-3B76-43C1-A241-416A2CFCA302.PNG"
+     alt="Mon espace Data et IA"
+     class="photo-site">
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ACCUEIL -->
+    <div class="hero" id="accueil">
+        <h1>Bienvenue dans mon espace Data & IA</h1>
+
+        <p>
+            Découvrez mon parcours, mes compétences
+            et mes projets dans la Data Science
+            et l'Intelligence Artificielle.
+        </p>
+
+        <a href="#apropos" class="btn">Découvrir mon parcours</a>
+    </div>
+
+    <!-- A PROPOS -->
+    <section id="apropos">
+        <h2>À propos de moi</h2>
+
+        <p>
+            Je développe mes compétences dans les domaines
+            de la Data Analytics, de la Data Science et
+            de l'Intelligence Artificielle.
+
+            Mon objectif est de transformer les données
+            en informations utiles pour résoudre des
+            problèmes concrets.
+        </p>
+    </section>
+
+    <!-- COMPETENCES -->
+    <section class="skills" id="competences">
+        <h2>Mes compétences</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Programmation et analyse de données.</p>
+            </div>
+
+            <div class="card">
+                <h3>SQL</h3>
+                <p>Gestion et interrogation des bases de données.</p>
+            </div>
+
+            <div class="card">
+                <h3>Power BI</h3>
+                <p>Visualisation et création de tableaux de bord.</p>
+            </div>
+
+            <div class="card">
+                <h3>Machine Learning</h3>
+                <p>Modélisation et apprentissage automatique.</p>
+            </div>
+
+            <div class="card">
+                <h3>HTML & CSS</h3>
+                <p>Création et conception de sites web.</p>
+            </div>
+
+            <div class="card">
+                <h3>Excel</h3>
+                <p>Analyse et organisation des données.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets">
+        <h2>Mes projets</h2>
+
+        <div class="project">
+            <h3>Projet 1 : Analyse de données</h3>
+            <p>
+                Utilisation de Python et Pandas pour analyser
+                et comprendre un ensemble de données.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Projet 2 : Tableau de bord</h3>
+            <p>
+                Création d'un tableau de bord interactif
+                avec Power BI.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Projet 3 : Intelligence Artificielle</h3>
+            <p>
+                Découverte du Machine Learning et création
+                de modèles prédictifs.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Me contacter</h2>
+
+        <p>
+            Vous souhaitez échanger sur la Data
+            et l'Intelligence Artificielle ?
+        </p>
+
+        <p>
+            Contact : <a href="mailto:contact@example.com">
+                contact@example.com
+            </a>
+        </p>
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>© 2026 - Mon espace Data & IA</p>
+        <p>Créé avec HTML et CSS</p>
+    </footer>
+
+</body>
+</html>
